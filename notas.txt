@@ -1,0 +1,5 @@
+crear una web con 16x16 divs cuadrados que ocupen todo el espacio usando javascript
+
+problema
+
+como creo un bucle que genere 16x16 divs?
