@@ -16,3 +16,15 @@ function createDivs() {
 };
 
 createDivs();
+
+
+const allDivs = document.querySelectorAll(".container > div");
+
+
+allDivs.forEach((div) => {
+    div.addEventListener("mouseover", () => div.style.backgroundColor = "red");
+});
+
+
+
+
