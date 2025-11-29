@@ -20,9 +20,20 @@ createDivs();
 
 const allDivs = document.querySelectorAll(".container > div");
 
+function getRandomColor() {
+    let letters = '0123456789ABCDEF';
+    let color = '#';
+    for (let i = 0; i < 6; i++) {
+        color += letters[Math.floor(Math.random()*16)];
+    };
+    return color.toString();
+};
+
+console.log(getRandomColor());
+
 
 allDivs.forEach((div) => {
-    div.addEventListener("mouseover", () => div.style.backgroundColor = "red");
+    div.addEventListener("mouseover", () => div.style.backgroundColor = getRandomColor());
 });
 
 const button = document.createElement("button");
